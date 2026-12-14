@@ -1,0 +1,193 @@
+[14.12.2026  4:51:01,48] Launcher started. 
+npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm warn deprecated lodash.get@4.4.2: This package is deprecated. Use the optional chaining (?.) operator instead.
+npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm warn deprecated boolean@3.2.0: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+
+added 171 packages, and audited 172 packages in 14s
+
+34 packages are looking for funding
+  run `npm fund` for details
+
+6 vulnerabilities (4 moderate, 2 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+[14.12.2026  4:51:16,23] WARNING: bin\yt-dlp.exe missing. 
+[14.12.2026  4:51:16,24] Starting Electron. 
+npm notice run sonora@1.2.0 start
+npm notice run electron .
+Downloading Electron binary...
+
+(electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-12-14T02:51:22.083Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":79,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--version"]}
+[2026-12-14T02:51:22.084Z] [ERROR] yt-dlp is installed but cannot be executed {"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:51:22.445Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":4,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:51:22.446Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":3,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:51:22.449Z] [ERROR] SoundCloud home charts failed {"durationMs":9,"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:51:22.449Z] [ERROR] Protocol request /api/v1/home failed Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\Users\makar\Downloads\Sonora\bin\yt-dlp.exe. Запустите setup-ytdlp.bat.
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at exithandler (node:child_process:424:5)
+    at ChildProcess.errorhandler (node:child_process:436:5)
+    at ChildProcess.emit (node:events:514:28)
+    at ChildProcess._handle.onexit (node:internal/child_process:322:12)
+    at onErrorNT (node:internal/child_process:554:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-12-14T02:51:22.452Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":5,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[14.12.2026  4:51:47,43] Electron exited normally. 
+[14.12.2026  4:51:48,21] yt-dlp setup started. 
+Downloading https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe
+2026.12.12
+yt-dlp installed: 23676803 bytes
+[14.12.2026  4:52:11,23] yt-dlp setup completed. 
+[14.12.2026  4:52:15,18] Launcher started. 
+[14.12.2026  4:52:15,30] Checking yt-dlp version... 
+2026.12.12
+[14.12.2026  4:52:17,58] Starting Electron. 
+npm notice run sonora@1.2.0 start
+npm notice run electron .
+
+(electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-12-14T02:52:23.811Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4627,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:52:23.811Z] [ERROR] SoundCloud home charts failed {"durationMs":4628,"error":{"name":"Error","message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stack":"Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at ChildProcess.exithandler (node:child_process:424:5)\n    at ChildProcess.emit (node:events:514:28)\n    at maybeClose (node:internal/child_process:1172:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"}}
+[2026-12-14T02:52:23.812Z] [ERROR] Protocol request /api/v1/home failed Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+[2026-12-14T02:52:23.829Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4637,"stderr":"ERROR: [soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:52:26.901Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":3071,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:52:31.943Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4227,"stderr":"ERROR: [soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:52:32.095Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4384,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:52:32.095Z] [ERROR] SoundCloud home charts failed {"durationMs":4385,"error":{"name":"Error","message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stack":"Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at ChildProcess.exithandler (node:child_process:424:5)\n    at ChildProcess.emit (node:events:514:28)\n    at maybeClose (node:internal/child_process:1172:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"}}
+[2026-12-14T02:52:32.096Z] [ERROR] Protocol request /api/v1/home failed Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+[2026-12-14T02:52:36.725Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4781,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:52:37.329Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":3814,"stderr":"ERROR: [soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:52:37.365Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":3855,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:52:37.365Z] [ERROR] SoundCloud home charts failed {"durationMs":3856,"error":{"name":"Error","message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stack":"Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at ChildProcess.exithandler (node:child_process:424:5)\n    at ChildProcess.emit (node:events:514:28)\n    at maybeClose (node:internal/child_process:1172:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"}}
+[2026-12-14T02:52:37.366Z] [ERROR] Protocol request /api/v1/home failed Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+[2026-12-14T02:52:40.676Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":3347,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[14.12.2026  4:54:00,40] Launcher started. 
+[14.12.2026  4:54:00,52] Checking yt-dlp version... 
+2026.12.12
+[14.12.2026  4:54:02,54] Starting Electron. 
+npm notice run sonora@1.2.0 start
+npm notice run electron .
+
+(electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-12-14T02:54:14.057Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":10038,"stderr":"ERROR: [soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:54:14.383Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":10373,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:54:14.384Z] [ERROR] SoundCloud home charts failed {"durationMs":10374,"error":{"name":"Error","message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stack":"Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at ChildProcess.exithandler (node:child_process:424:5)\n    at ChildProcess.emit (node:events:514:28)\n    at maybeClose (node:internal/child_process:1172:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"}}
+[2026-12-14T02:54:14.385Z] [ERROR] Protocol request /api/v1/home failed Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+[2026-12-14T02:54:18.339Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4281,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:55:27.924Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":17199,"stderr":"ERROR: [soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:55:27.930Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":17251,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:55:27.931Z] [ERROR] SoundCloud home charts failed {"durationMs":17252,"error":{"name":"Error","message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stack":"Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at ChildProcess.exithandler (node:child_process:424:5)\n    at ChildProcess.emit (node:events:514:28)\n    at maybeClose (node:internal/child_process:1172:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"}}
+[2026-12-14T02:55:27.931Z] [ERROR] Protocol request /api/v1/home failed Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+[2026-12-14T02:55:35.185Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":7260,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:55:50.222Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":6378,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[2026-12-14T02:55:50.223Z] [ERROR] SoundCloud home charts failed {"durationMs":6379,"error":{"name":"Error","message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stack":"Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at ChildProcess.exithandler (node:child_process:424:5)\n    at ChildProcess.emit (node:events:514:28)\n    at maybeClose (node:internal/child_process:1172:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:335:5)"}}
+[2026-12-14T02:55:50.223Z] [ERROR] Protocol request /api/v1/home failed Error: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at ChildProcess.exithandler (node:child_process:424:5)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+[2026-12-14T02:55:50.396Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":6547,"stderr":"ERROR: [soundcloud] charts/new: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/new?genre=all-music"]}
+[2026-12-14T02:55:54.601Z] [ERROR] yt-dlp завершился с ошибкой {"message":"[soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","code":1,"killed":false,"signal":null,"durationMs":4204,"stderr":"ERROR: [soundcloud] charts/top: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)","stdout":"null\n","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","--ignore-errors","-J","https://soundcloud.com/charts/top?genre=all-music"]}
+[14.12.2026  4:55:55,84] Electron exited normally. 
+[14.12.2026  4:59:20,68] Launcher started. 
+npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm warn deprecated lodash.get@4.4.2: This package is deprecated. Use the optional chaining (?.) operator instead.
+npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm warn deprecated boolean@3.2.0: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+
+added 171 packages, and audited 172 packages in 17s
+
+34 packages are looking for funding
+  run `npm fund` for details
+
+6 vulnerabilities (4 moderate, 2 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+[14.12.2026  4:59:38,81] WARNING: bin\yt-dlp.exe missing. 
+[14.12.2026  4:59:38,83] Starting Electron. 
+npm notice run sonora@1.2.0 start
+npm notice run electron .
+Downloading Electron binary...
+
+(electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-12-14T02:59:46.069Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":95,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--version"]}
+[2026-12-14T02:59:46.071Z] [ERROR] yt-dlp is installed but cannot be executed {"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:59:46.736Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":5,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","-J","ytsearch20:popular music 2026"]}
+[2026-12-14T02:59:46.738Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":4,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","-J","ytsearch20:new music 2026"]}
+[2026-12-14T02:59:46.738Z] [ERROR] Music source search failed {"source":"yt","query":"popular music 2026","durationMs":7,"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:59:46.739Z] [ERROR] Music source search failed {"source":"yt","query":"new music 2026","durationMs":6,"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:59:46.739Z] [ERROR] Protocol request /api/v1/home failed Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\Users\makar\Downloads\Sonora\bin\yt-dlp.exe. Запустите setup-ytdlp.bat.
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at exithandler (node:child_process:424:5)
+    at ChildProcess.errorhandler (node:child_process:436:5)
+    at ChildProcess.emit (node:events:514:28)
+    at ChildProcess._handle.onexit (node:internal/child_process:322:12)
+    at onErrorNT (node:internal/child_process:554:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-12-14T02:59:54.742Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":5,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","-J","ytsearch20:popular music 2026"]}
+[2026-12-14T02:59:54.743Z] [ERROR] yt-dlp завершился с ошибкой {"message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","code":"ENOENT","errno":-4058,"durationMs":3,"stderr":"","stdout":"","executable":"C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe","args":["--no-warnings","--encoding","utf-8","--js-runtimes","node:C:\\Users\\makar\\Downloads\\Sonora\\node_modules\\electron\\dist\\electron.exe","--flat-playlist","-J","ytsearch20:new music 2026"]}
+[2026-12-14T02:59:54.744Z] [ERROR] Music source search failed {"source":"yt","query":"popular music 2026","durationMs":7,"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:59:54.744Z] [ERROR] Music source search failed {"source":"yt","query":"new music 2026","durationMs":5,"error":{"name":"Error","message":"yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.","stack":"Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\\Users\\makar\\Downloads\\Sonora\\bin\\yt-dlp.exe. Запустите setup-ytdlp.bat.\n    at C:\\Users\\makar\\Downloads\\Sonora\\sources.js:33:27\n    at exithandler (node:child_process:424:5)\n    at ChildProcess.errorhandler (node:child_process:436:5)\n    at ChildProcess.emit (node:events:514:28)\n    at ChildProcess._handle.onexit (node:internal/child_process:322:12)\n    at onErrorNT (node:internal/child_process:554:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"}}
+[2026-12-14T02:59:54.745Z] [ERROR] Protocol request /api/v1/home failed Error: yt-dlp.exe не найден или Windows не смог его запустить. Ожидаемый путь: C:\Users\makar\Downloads\Sonora\bin\yt-dlp.exe. Запустите setup-ytdlp.bat.
+    at C:\Users\makar\Downloads\Sonora\sources.js:33:27
+    at exithandler (node:child_process:424:5)
+    at ChildProcess.errorhandler (node:child_process:436:5)
+    at ChildProcess.emit (node:events:514:28)
+    at ChildProcess._handle.onexit (node:internal/child_process:322:12)
+    at onErrorNT (node:internal/child_process:554:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[14.12.2026  4:59:55,81] Electron exited normally. 
+[14.12.2026  4:59:59,67] yt-dlp setup started. 
+Downloading https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe
+2026.12.12
+yt-dlp installed: 23676803 bytes
+[14.12.2026  5:00:27,85] yt-dlp setup completed. 
+[14.12.2026  5:00:31,60] Launcher started. 
+[14.12.2026  5:00:31,73] Checking yt-dlp version... 
+2026.12.12
+[14.12.2026  5:00:34,77] Starting Electron. 
+npm notice run sonora@1.2.0 start
+npm notice run electron .
+
+(electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[14.12.2026  5:01:03,32] Launcher started. 
+[14.12.2026  5:01:03,45] Checking yt-dlp version... 
+2026.12.12
+[14.12.2026  5:01:05,52] Starting Electron. 
+npm notice run sonora@1.2.0 start
+npm notice run electron .
+
+(electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
